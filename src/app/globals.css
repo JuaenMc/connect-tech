@@ -1,0 +1,70 @@
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+/* Fonte pixelada */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body {
+  background-color: #1a1a1a;
+  color: #00ff00;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  /* Aplica a fonte pixelada a todo o corpo para consistência */
+  font-family: 'Press Start 2P', cursive;
+}
+
+main {
+  flex: 1;
+}
+
+.retro-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 50vh; /* Ajuste a altura conforme necessário */
+}
+
+.pixel-font {
+  font-family: 'Press Start 2P', cursive;
+}
+
+.retro-text {
+  font-size: 2rem; /* Ajuste o tamanho da fonte */
+  text-shadow: 2px 2px #000000;
+  line-height: 1.5;
+  color: #00ff00; /* Garante a cor verde */
+}
+
+.blinking-cursor {
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  from, to {
+    color: transparent;
+  }
+  50% {
+    color: #00ff00;
+  }
+}
+
+/* Adicionando estilos para Navbar e Footer para combinar com o tema */
+.navbar, .footer {
+    background-color: #000 !important;
+    border-bottom: 2px solid #00ff00;
+}
+
+.footer {
+    border-top: 2px solid #00ff00;
+    border-bottom: none;
+}
+
+.navbar-brand, .nav-link, .footer .text-muted {
+    font-family: 'Press Start 2P', cursive;
+    color: #00ff00 !important;
+}
+
+.navbar-brand:hover, .nav-link:hover {
+    color: #ffffff !important;
+}

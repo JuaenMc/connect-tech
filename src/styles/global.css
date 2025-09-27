@@ -1,0 +1,57 @@
+@font-face {
+  font-family: 'PressStart2P';
+  src: url('/fonts/PressStart2P-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  background-color: #f0f2f5; /* Um cinza claro para o fundo geral */
+}
+
+.pixel-font {
+  font-family: 'PressStart2P', cursive;
+  /* Desativa o anti-aliasing para uma aparência mais nítida e pixelada */
+  image-rendering: -webkit-optimize-contrast; /* Chrome/Safari */
+  image-rendering: -moz-crisp-edges; /* Firefox */
+  image-rendering: pixelated; /* Padrão */
+  -webkit-font-smoothing: none;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.retro-container {
+  background-color: #000;
+  padding: 4rem 2rem;
+  border-radius: 0.5rem;
+  text-align: center;
+  border: 3px solid #00ff00;
+  box-shadow: 0 0 20px #00ff00, inset 0 0 10px #00ff00;
+}
+
+.retro-text {
+  color: #00ff00;
+  text-shadow: 0 0 8px #00ff00;
+  font-size: 2.5rem;
+}
+
+.blinking-cursor {
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  from,
+  to {
+    color: transparent;
+  }
+  50% {
+    color: #00ff00;
+  }
+}
+
+.nomepagina {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  align-items: baseline;
+}
